@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YT Music Custom Lyrics",
+  "version": "1.0",
+  "description": "Stores lyrics locally per video. No data leaves the device.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
